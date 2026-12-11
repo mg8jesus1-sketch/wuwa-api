@@ -109,6 +109,10 @@ Reglas: usuario de al menos 3 caracteres, correo válido y contraseña de al men
 
 Las tres devuelven la lista actualizada con el mismo formato que `/api/resonators`.
 
+## Integración con Android
+
+Ejemplos de `curl`, DTO de Kotlin, interfaz Retrofit, interceptor del token y tabla de errores en [docs/integracion-android.md](docs/integracion-android.md).
+
 ## Estructura
 
 ```
