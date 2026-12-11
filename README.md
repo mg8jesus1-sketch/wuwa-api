@@ -128,6 +128,6 @@ test/api.test.js         pruebas de extremo a extremo
 
 ## Datos y licencia
 
-Los JSON de `data/` provienen de [FahriAdison/wuwa_api](https://github.com/FahriAdison/wuwa_api) (licencia MIT), a su vez basado en [resonance-rest/api](https://github.com/resonance-rest/api). Son datos de la comunidad y pueden tener valores incompletos (`"Unknown"`, `skills` vacío) o inexactos. Se pueden corregir editando los archivos. Las imágenes se enlazan desde el wiki de Fandom.
+Los JSON de `data/` provienen de [FahriAdison/wuwa_api](https://github.com/FahriAdison/wuwa_api) (commit `b14c3f8`, 6 de octubre de 2026). Ese proyecto declara licencia MIT en su README y en su `package.json`, pero no incluye un archivo `LICENSE`. A su vez se basa en [resonance-rest/api](https://github.com/resonance-rest/api), que no declara ninguna licencia. Son datos de la comunidad y pueden tener valores incompletos (`"Unknown"`, `skills` vacío) o inexactos. Se pueden corregir editando los archivos. Las imágenes se enlazan desde el wiki de Fandom.
 
 Wuthering Waves es una marca de Kuro Games. Este proyecto no está afiliado a ella.
